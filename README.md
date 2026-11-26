@@ -121,7 +121,7 @@ Le dossier `data/` et les fichiers marqués « généré » n'existent pas au d�
 Avec Git :
 
 ```powershell
-git clone https://github.com/VOTRE_NOM_UTILISATEUR/projet-classification-image.git
+git clone https://github.com/youssefcheberli-sketch/projet-classification-image
 cd projet-classification-image
 ```
 
