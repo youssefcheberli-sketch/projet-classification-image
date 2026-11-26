@@ -377,3 +377,5 @@ git push
 Ce mini-projet met en œuvre les étapes principales d'une application de vision par ordinateur : préparation des données, prétraitement, apprentissage par transfert, évaluation et démonstration interactive.
 
 Avec MobileNetV3-Small et Streamlit, il propose une première solution de classification automatique de documents, qui prédit la catégorie d'une image et montre les probabilités associées. Plus de données et d'expériences permettraient d'améliorer sa fiabilité.
+#   p r o j e t - c l a s s i f i c a t i o n - i m a g e  
+ 
